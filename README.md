@@ -1,84 +1,45 @@
-\# Employee Management System
+# Employee Management System
 
+A console-based Employee Management System developed using **Java, JDBC, and MySQL**.  
+The application allows users to manage employee records through a simple menu-driven interface.
 
+## 🚀 Features
 
-A Java console-based Employee Management System developed using Java, JDBC, and MySQL.
+- ➕ Add new employee
+- 📋 Display all employees
+- 🔍 Search employee by ID
+- ✏️ Update employee details
+- 🗑️ Delete employee
+- 🗄️ MySQL database integration
+- 🔐 Parameterized SQL queries using `PreparedStatement`
+- 🖥️ Menu-driven console interface
+- ♻️ Proper database resource handling
 
+## 🛠️ Technologies Used
 
+| Technology | Purpose |
+|---|---|
+| Java | Application development |
+| JDBC | Java–MySQL connectivity |
+| MySQL | Database |
+| Eclipse IDE | Development environment |
+| Git | Version control |
+| GitHub | Source code hosting |
 
-\## Features
+## 📂 Project Structure
 
-
-
-\- Add Employee
-
-\- View Employees
-
-\- Update Employee
-
-\- Delete Employee
-
-\- Search Employee
-
-\- MySQL Database Connectivity
-
-\- JDBC PreparedStatement
-
-
-
-\## Technologies Used
-
-
-
-\- Java
-
-\- JDBC
-
-\- MySQL
-
-\- Eclipse IDE
-
-\- Git \& GitHub
-
-
-
-\## Project Structure
-
-
-
-src/
-
-└── com.project.operations/
-
-&#x20;   ├── DBConnection.java
-
-&#x20;   ├── Employee.java
-
-&#x20;   ├── EmployeeDAO.java
-
-&#x20;   └── Main.java
-
-
-
-\## Database
-
-
-
-This project uses MySQL for storing employee information.
-
-
-
-\## How to Run
-
-
-
-1\. Clone the repository.
-
-2\. Open the project in Eclipse.
-
-3\. Configure MySQL database.
-
-4\. Update database username and password in `DBConnection.java`.
-
-5\. Run `Main.java`.
-
+```text
+EmployeeManagementSystem/
+│
+├── src/
+│   └── com/
+│       └── project/
+│           └── operations/
+│               ├── DBConnection.java
+│               ├── Employee.java
+│               ├── EmployeeDAO.java
+│               └── Main.java
+│
+├── .gitignore
+├── README.md
+└── .project
